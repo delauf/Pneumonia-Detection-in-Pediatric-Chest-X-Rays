@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/delauf/Pneumonia-Detection-in-Pediatric-Chest-X-Rays/blob/main/Pneumonia.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/delauf/Pneumonia-Detection-in-Pediatric-Chest-X-Rays/blob/main/Pneumonia)
 # Pneumonia Detection in Pediatric Chest X-Rays
 
 A complete medical-imaging pipeline — from raw scans to an interpretable deep-learning classifier — that distinguishes pneumonia from normal chest X-rays in pediatric patients. The project pairs a transfer-learning CNN with a Grad-CAM interpretability analysis that traces the model's failures back to a real anatomical confound rather than stopping at an accuracy number.
